@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Safe App</title>
+    <meta name="description" content="A Safe App built with Vite + TypeScript + Web Components">
+    
+    <!-- Safe App specific meta tags -->
+    <meta name="application-name" content="My Safe App">
+    <meta name="safe-app" content="true">
+    <meta name="safe-app-name" content="My Safe App">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/src/assets/favicon.svg">
+    <link rel="manifest" href="/manifest.json">
+    
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background-color: #f9fafb;
+        }
+        
+        #loading {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+        
+        .loading-spinner {
+            width: 3rem;
+            height: 3rem;
+            border: 3px solid #e5e7eb;
+            border-top: 3px solid #3b82f6;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+    <div id="loading">
+        <div class="loading-spinner"></div>
+        <p>Loading Safe App...</p>
+    </div>
+
+    <noscript>
+        <div style="padding: 2rem; text-align: center; background: #fef2f2; color: #dc2626;">
+            <h2>JavaScript Required</h2>
+            <p>This Safe app requires JavaScript to be enabled.</p>
+        </div>
+    </noscript>
+
+    <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

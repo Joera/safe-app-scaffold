@@ -1,0 +1,35 @@
+{
+  "name": "safe-app-scaffold",
+  "version": "1.0.0",
+  "description": "Scaffold for building Safe Apps with Vite + TypeScript + Web Components",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "serve": "vite preview --port 3000",
+    "type-check": "tsc --noEmit",
+    "clean": "rimraf dist",
+    "scaffold": "node scripts/scaffold.js"
+  },
+  "devDependencies": {
+    "@types/node": "^20.6.0",
+    "rimraf": "^5.0.1",
+    "typescript": "^5.2.2",
+    "vite": "^4.4.5"
+  },
+  "dependencies": {
+    "@safe-global/safe-apps-sdk": "^9.1.0",
+    "ethers": "^5.7.2",
+    "terser": "^5.44.0"
+  },
+  "keywords": [
+    "safe",
+    "ethereum",
+    "web3",
+    "typescript",
+    "vite",
+    "scaffold"
+  ],
+  "license": "MIT"
+}
